@@ -1,0 +1,14 @@
+# Floci: emulador local de AWS (MIT, sin cuenta ni token). https://github.com/floci-io/floci
+#   docker compose up -d      arranca en http://localhost:4566
+#   docker compose down       lo detiene (en modo memory se pierde todo: es lo que quieres para practicar)
+services:
+  floci:
+    image: floci/floci:latest
+    container_name: floci
+    user: root
+    ports:
+      - "4566:4566"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock   # Lambda se ejecuta en contenedores reales
+    environment:
+      FLOCI_STORAGE_MODE: memory                    # memory | persistent | hybrid | wal

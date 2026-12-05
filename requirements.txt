@@ -9,6 +9,25 @@ plotly>=5.18
 boto3>=1.28        # retos 15-16: procesamiento y validación en S3
 pyyaml>=6.0        # reto 09: sistema de configuración
 
+# Ingeniería de datos (módulo 06)
+requests>=2.31         # APIs y descargas
+beautifulsoup4>=4.12   # HTML
+lxml>=5.0              # pd.read_html
+openpyxl>=3.1          # Excel
+sqlalchemy>=2.0        # PostgreSQL desde pandas
+psycopg[binary]>=3.1   # driver de PostgreSQL
+polars>=1.0
+fastapi>=0.110
+uvicorn>=0.29
+httpx>=0.27            # cliente de pruebas de FastAPI
+redis>=5.0             # flujos de eventos (capstone, lección 07 y reto 5)
+pytest>=8.0
+ruff>=0.4
+mypy>=1.10
+import-linter>=2.0
+lark>=1.1             # análisis sintáctico
+# Airflow (06/04_pipelines/02_orquestacion/03) se instala en un entorno aparte: ver la lección
+
 # Spark (módulo 05) — requiere Java 17 o superior
 pyspark>=3.5,<5
 pyarrow>=14.0      # Parquet desde pandas y Pandas UDFs

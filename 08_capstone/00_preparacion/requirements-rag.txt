@@ -1,0 +1,7 @@
+# Entorno propio de la lección 06 (embeddings y búsqueda vectorial) y del reto 4 del capstone.
+# fastembed arrastra un motor de modelos pesado: por eso NO se instala en el entorno general.
+#   python -m venv ~/rag-venv && source ~/rag-venv/bin/activate
+#   pip install -r 08_capstone/00_preparacion/requirements-rag.txt
+fastembed>=0.9
+numpy>=1.24
+psycopg[binary]>=3.1

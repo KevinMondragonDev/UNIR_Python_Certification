@@ -1,0 +1,6 @@
+# Entorno propio de la lección 02 (dbt básico) y del reto 2 del capstone.
+# dbt fija las versiones de muchas bibliotecas: por eso NO se instala en el entorno general.
+#   python -m venv ~/dbt-venv && source ~/dbt-venv/bin/activate
+#   pip install -r 08_capstone/00_preparacion/requirements-dbt.txt
+dbt-core>=1.10,<2
+dbt-postgres>=1.9,<2

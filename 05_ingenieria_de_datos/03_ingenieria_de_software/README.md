@@ -1,0 +1,38 @@
+# 03 — Ingeniería de software
+
+⬅️ Vienes de: [Limpieza y eficiencia](../02_limpieza_y_eficiencia) · ➡️ Sigues con: [Pipelines](../04_pipelines)
+
+Que tu código lo pueda instalar, entender y cambiar otra persona.
+
+## Paso a paso
+
+Hazlo en este orden. Cada microsección es un bloque corto que puedes cerrar en una o dos sesiones.
+
+### 01 · Git
+
+Historial, ramas, conflictos y pull requests.
+
+| Lección | Tema | Tiempo |
+|---|---|---|
+| 01 | [Git básico](01_git/01_git_basico.md) | 1.5 h |
+| 02 | [Git: ramas, conflictos y remotos](01_git/02_git_ramas_y_remotos.md) | 1.5 h |
+
+### 02 · Paquetes, pruebas y entornos
+
+Un paquete instalable, estilo automático, tests con pytest y un entorno que arranca igual en cualquier máquina.
+
+| Lección | Tema | Tiempo |
+|---|---|---|
+| 03 | [Paquetes, estilo y documentación](02_paquetes_y_pruebas/03_paquetes_y_estilo.md) | 2 h |
+| 04 | [Testing con pytest](02_paquetes_y_pruebas/04_testing_con_pytest.py) | 2 h |
+| 05 | [Docker y Docker Compose](02_paquetes_y_pruebas/05_docker_y_compose.md) | 2 h |
+
+## Cierre de la sección
+
+Cuando termines las lecciones 1 a 4: [`DevSandbox-limpiador`](03_devsandbox_limpiador.md). Es el mismo DevSandbox para todas las microsecciones: junta lo de la sección entera.
+
+## Antes de pasar a la siguiente
+
+- [ ] Hiciste el «tu turno» y el reto de cada lección, no solo ejecutaste los ejemplos.
+- [ ] Tu `DevSandbox-limpiador` pasa la lista de cierre de [`NIGHTBUILDS.md`](../../NIGHTBUILDS.md).
+- [ ] Anotaste la fecha en el calendario de [`REPASO.md`](../../REPASO.md) para repasar esta sección.

@@ -37,7 +37,7 @@ jobs:
       - name: Instalar dependencias
         run: pip install -r requirements.txt
       - name: Ejemplos, soluciones y proyecto integrador
-        working-directory: 05_spark/02_ruta_sparksql
+        working-directory: 06_spark/01_ruta_sparksql
         env:
           PYSPARK_PYTHON: python
         run: python supervision/smoke_test.py
